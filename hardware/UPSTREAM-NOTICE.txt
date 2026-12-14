@@ -1,0 +1,9 @@
+Original Lily58 Pro design by Naoki Katahira (kata0510)
+Project: https://github.com/kata0510/Lily58
+Plate source: https://github.com/kata0510/Lily58/blob/58c649797c185b7b32b9928d4546665153cfacfd/Pro/Case/Lily58_Pro_TOP.kicad_pcb
+
+The standard plate DXFs adapt the original cut geometry into left and right
+drawings in millimetres. The Choc V2 left plate moves one thumb cutout by
+2.25 mm to match the PandaKB PCB revision.
+
+License and original attribution: plates/LICENSE
