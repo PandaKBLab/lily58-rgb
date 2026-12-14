@@ -13,14 +13,11 @@ The STEP models show the 1.6 mm bare-board outline, cutouts and drilled holes fo
 
 ## Switch plates
 
-| Layout | Left DXF | Right DXF |
-| --- | --- | --- |
-| Standard Lily58 Pro | [Left plate](hardware/plates/lily58-switch-plate-left.dxf) | [Right plate](hardware/plates/lily58-switch-plate-right.dxf) |
-| PandaKB Choc V2 | [Choc V2 left plate](hardware/plates/lily58-rgb-choc-v2-left-switch-plate.dxf) | [Standard right plate](hardware/plates/lily58-switch-plate-right.dxf) |
+MX V2 and Choc V2 share the standard Lily58 Pro switch plates. The DXFs are 1:1 in millimetres.
 
-The DXFs are 1:1 in millimetres. On the Choc V2 left PCB, the second thumb switch from the split centre sits 2.25 mm closer to the main key rows than on the MX V2 left PCB or the mirrored Choc V2 right PCB. The dedicated Choc left plate moves this cutout to match the PCB. CAD overlay checked, physical fit pending.
-
-![Annotated comparison of the Choc V2 left thumb switch with MX V2 left and mirrored Choc V2 right](docs/lily58-rgb-v2-thumb-position.svg)
+| Left DXF | Right DXF |
+| --- | --- |
+| [Left plate](hardware/plates/lily58-switch-plate-left.dxf) | [Right plate](hardware/plates/lily58-switch-plate-right.dxf) |
 
 ## Schematic
 
